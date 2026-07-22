@@ -1,0 +1,19 @@
+{
+  "name": "trustttl",
+  "version": "0.0.1",
+  "private": true,
+  "description": "TrustTTL project foundation",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm --workspace apps/web run build",
+    "dev": "npm --workspace apps/web run dev",
+    "lint": "npm --workspace apps/web run lint",
+    "typecheck": "npm --workspace apps/web run typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
