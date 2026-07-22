@@ -10,9 +10,13 @@ readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
+  "alembic==1.17.2",
   "fastapi==0.120.2",
   "pydantic==2.11.7",
   "pydantic-settings==2.11.0",
+  "psycopg[binary]==3.3.4",
+  "sqlalchemy==2.0.47",
+  "sqlalchemy-cockroachdb==2.0.4",
   "uvicorn==0.38.0",
 ]
 
